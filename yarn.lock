@@ -1106,12 +1106,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^22.20.7":
-  version: 22.20.7
-  resolution: "@types/node@npm:22.20.7"
+"@types/node@npm:^22.20.8":
+  version: 22.20.8
+  resolution: "@types/node@npm:22.20.8"
   dependencies:
     undici-types: ~6.21.0
-  checksum: 609c448ff158912367f86910f7507e98761d8945bc879cb996b9896f80959ec1c452d5abed7d6508e6e743ddfb15713d99d8bbd9f5c09ae1afd7181612215ed6
+  checksum: 0af1069c8cd4fc5a522daf7d13f6b529f36d9a8410f724ccf804f1147945a10c5dbd908332b8996ca22a83e401ae7a25fdf159f00ce7a24c4abaec1be6698bb1
   languageName: node
   linkType: hard
 
@@ -2960,7 +2960,7 @@ __metadata:
     "@sapphire/pieces": ^3.9.0
     "@sapphire/shapeshift": ^3.9.3
     "@types/lua-json": ^1.0.3
-    "@types/node": ^22.20.7
+    "@types/node": ^22.20.8
     "@typescript-eslint/eslint-plugin": ^8.74.0
     "@typescript-eslint/parser": ^8.74.0
     bullmq: ^1.91.1
